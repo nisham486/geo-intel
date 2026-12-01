@@ -1,0 +1,88 @@
+{
+  "input_dim": 512,
+  "country_labels": [
+    "Australia",
+    "Brazil",
+    "Egypt",
+    "France",
+    "Germany",
+    "Greece",
+    "India",
+    "Italy",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "region_labels": [
+    "Attica||Greece",
+    "Berlin||Germany",
+    "Giza||Egypt",
+    "Greater London||United Kingdom",
+    "Kanto||Japan",
+    "Lazio||Italy",
+    "New South Wales||Australia",
+    "New York||United States",
+    "Rio de Janeiro||Brazil",
+    "Uttar Pradesh||India",
+    "\u00cele-de-France||France"
+  ],
+  "country_centroids": {
+    "Australia": {
+      "lat": -33.8567844,
+      "lon": 151.2152967,
+      "code": "AU"
+    },
+    "Brazil": {
+      "lat": -22.951898,
+      "lon": -43.21050033333333,
+      "code": "BR"
+    },
+    "Egypt": {
+      "lat": 29.979200000000002,
+      "lon": 31.134200000000003,
+      "code": "EG"
+    },
+    "France": {
+      "lat": 48.8584,
+      "lon": 2.2945,
+      "code": "FR"
+    },
+    "Germany": {
+      "lat": 52.5163,
+      "lon": 13.377699999999999,
+      "code": "DE"
+    },
+    "Greece": {
+      "lat": 37.97151066666667,
+      "lon": 23.725696,
+      "code": "GR"
+    },
+    "India": {
+      "lat": 27.1751,
+      "lon": 78.0421,
+      "code": "IN"
+    },
+    "Italy": {
+      "lat": 41.89020133333333,
+      "lon": 12.492204000000001,
+      "code": "IT"
+    },
+    "Japan": {
+      "lat": 35.658601000000004,
+      "lon": 139.74540766666667,
+      "code": "JP"
+    },
+    "United Kingdom": {
+      "lat": 51.50256658,
+      "lon": -0.12422870999999998,
+      "code": "GB"
+    },
+    "United States": {
+      "lat": 40.68919466666666,
+      "lon": -74.04449,
+      "code": "US"
+    }
+  },
+  "train_size": 23,
+  "test_size": 9
+}

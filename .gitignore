@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Large data & model weights (document retrieval in README)
+datasets/raw/
+datasets/processed/images/
+!datasets/.gitkeep
+model_artifacts/*.pt
+model_artifacts/*.pth
+model_artifacts/*.bin
+model_artifacts/*.safetensors
+model_artifacts/*.index
+!model_artifacts/.gitkeep
+
+# Local runtime storage
+backend/uploads/
+backend/geointel.db
+*.log
+.DS_Store
+Thumbs.db
